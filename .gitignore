@@ -1,0 +1,14 @@
+# Editor and OS noise
+*~
+.DS_Store
+
+# Leftover backups
+*.bak
+*.bak-*
+*.orig
+*.rej
+
+# Build outputs, should a build ever run inside the tree
+out/
+*.zip
+*.img

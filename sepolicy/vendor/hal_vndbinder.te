@@ -1,0 +1,29 @@
+# Rules the MediaTek vendor HALs need that AOSP's minimal vendor policy lacks.
+
+# Vendor HALs talk to the vendor-side service manager over /dev/vndbinder.
+vndbinder_use(hal_graphics_composer_default)
+vndbinder_use(hal_gatekeeper_default)
+vndbinder_use(hal_keymaster_default)
+vndbinder_use(hal_audio_default)
+vndbinder_use(hal_camera_default)
+vndbinder_use(hal_sensors_default)
+vndbinder_use(hal_wifi_default)
+vndbinder_use(hal_bluetooth_default)
+vndbinder_use(hal_light_default)
+vndbinder_use(hal_power_default)
+vndbinder_use(hal_memtrack_default)
+vndbinder_use(hal_thermal_default)
+vndbinder_use(hal_vibrator_default)
+vndbinder_use(hal_drm_default)
+vndbinder_use(hal_health_default)
+
+# Health HAL reads battery/thermal sysfs nodes.
+allow hal_health_default sysfs:file r_file_perms;
+
+# MTK's vendor init writes tunables under /proc and loads kernel modules.
+allow vendor_init proc:file w_file_perms;
+allow vendor_init proc_net:file w_file_perms;
+allow vendor_init self:capability sys_module;
+allow init sysfs:file setattr;
+
+# First boot has to fsck/format userdata and metadata.

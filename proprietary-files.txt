@@ -1,0 +1,4 @@
+# The authoritative blob manifest is maintained with the vendor repository:
+#   vendor/ydt1/ydt1/proprietary-files.txt   (839 entries, format source:path)
+# Nothing is extracted from a device here; the vendor snapshot is already
+# committed, so this file only records where to look.

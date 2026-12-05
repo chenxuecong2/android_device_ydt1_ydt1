@@ -1,0 +1,6 @@
+# MTK keypad driver key layout for ydt1.
+# The vendor snapshot ships no keylayout, so the GPIO keys are mapped here.
+
+key 114   VOLUME_DOWN
+key 115   VOLUME_UP
+key 116   POWER

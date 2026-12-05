@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<audioPolicyConfiguration xmlns:xi="http://www.w3.org/2001/XInclude" version="1.0"><globalConfiguration speaker_drc_enabled="false" /><modules><xi:include href="stub_audio_policy_configuration.xml" /></modules><xi:include href="audio_policy_volumes.xml" /><xi:include href="default_volume_tables.xml" /><xi:include href="surround_sound_configuration_5_0.xml" /></audioPolicyConfiguration>

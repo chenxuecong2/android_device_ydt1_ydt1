@@ -1,0 +1,15 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Display: 720x1280 panel at 320 dpi
+ro.sf.lcd_density=320
+
+# Dalvik heap for 1950 MB of RAM
+dalvik.vm.heapstartsize=8m
+dalvik.vm.heapgrowthlimit=128m
+dalvik.vm.heapsize=256m
+dalvik.vm.heapminfree=4m
+dalvik.vm.heapmaxfree=8m
